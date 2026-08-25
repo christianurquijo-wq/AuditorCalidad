@@ -1,0 +1,5 @@
+python_agente/.env
+python_agente/*.json
+python_agente/__pycache__/
+python_agente/tests/__pycache__/
+python_agente/.pytest_cache/
